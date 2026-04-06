@@ -1,0 +1,7 @@
+# expense_sankey.html is generated output — bundle d3 libs into the HTML template.
+# Regenerate with:  python3 generate_sankey.py
+# It fetches ../data/all_purchases.csv at runtime (no personal data embedded).
+expense_sankey.html
+
+# Exclude any CSV files that might accidentally end up here
+*.csv
